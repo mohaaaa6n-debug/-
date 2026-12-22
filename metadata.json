@@ -1,0 +1,6 @@
+{
+  "name": "ورتّل — المصحف وتفسير ابن كثير",
+  "description": "مصحف القرآن الكريم كاملاً مع تفسير ابن كثير لكل صفحة، والأذكار اليومية، والأربعون النووية وشرحها، ومتتبع المهام والورد اليومي والإنجازات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
